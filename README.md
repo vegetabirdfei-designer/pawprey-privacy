@@ -6,4 +6,4 @@
 - [Support / 帮助](https://vegetabirdfei-designer.github.io/pawprey-privacy/support.html)
 
 Publisher: VegetableBird  
-Contact: VegetabirdfeiGames@gmail.com
+Contact: vegetabirdgames@gmail.com
